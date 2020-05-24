@@ -25,7 +25,7 @@ ethereum program nor need there be an exchange of anything much less
 anything valuable, except the gas to the system, in an ethereum
 program.  So it's a lie to call it a contract.  It's not a contract.<P>
 
-But the promise is attractive, it's not actually madness, it is
+But the promise of creating actual digital contracts is attractive, it's not actually madness, it is
 something achieveable, I believe.  So let me try to push things in the
 direction of something real that meets that promise. To wit:
 
