@@ -149,9 +149,9 @@ or a photo of a box with the china recieved in broken condition within
 
 This protocol tries to prevent swindles. What is a swindle? A party
 bought but didn't receive (e.g. in the ethereum namespace auction; you
-can very easily send ether to an address and not get what it's owner
-advertised and you intended.) To prevent it, "transfer" above encodes
-many real-world-connected conditions: was it sent? Was it received?
+can very easily send ether to an address and not get what its owner
+advertised and you intended.) To prevent swindles, "transfer", above, encodes
+many real-world-connected conditions: Was it sent? Was it received?
 Was it right? Etc. And purchases in the ethereum space ought to be
 protected in those ways.
 
@@ -171,17 +171,17 @@ bject to JUDGE and PROTOCOL
 <LI>Seller: M5 I reject terms (then Judge says Cancel order to S & B)
 <LI>Seller: M6 I accept terms
 <LI>Buyer: M7 I accept terms
-<LI>Judge: M8 Buyer: sent TOTAL PRICE
+<LI>Judge: M8 Buyer: send TOTAL PRICE 
 <LI>Buyer: M9 sends AMOUNT
 <LI>Judge: M10 partial payments not accepted, you owe AMOUNT, please send it.
 <LI>Judge: M11 Timeout, returns AMOUNT to Buyer, cancels order with Seller
 <LI>Buyer: M12 sends AMOUNT
 <LI>Judge: M13 Seller: Buyer has deposited full amount into escrow.  You are obligated to deliver per SHIP
 METHOD on SCHEDULE.
-<LI>Seller: M14 Shipment receipt.
+<LI>Seller: M14 Seller: Shipment receipt.
 <LI>Buyer: M15 Judge: Received shipment.
 <LI>Buyer: M16 Judge: Purchase meets expectations.  Release payment.
-<LI>Judge: M17 Seller: Buyer happy, sends AMOUNT.
+<LI>Judge: M17 Seller: Buyer happy. Sends AMOUNT.
 <LI>Buyer: M18 Product warrantee service required.  Breakage description, documentation, photos, etc.
 <LI>Judge: M19 Seller: please handle it.  Sending documentation.
 <LI>Seller: M20 Judge: pass on this RMA number.
@@ -191,7 +191,7 @@ METHOD on SCHEDULE.
 <LI>Seller: M24 Replacement shipped.
 <LI>Buyer: M25 Replacement received.
 </UL>
-  <P>
+<P>
 
 This set of messages is essentially a protocol that governs the
 process of a purchase.<P>
@@ -326,7 +326,7 @@ proctype Judge() { // Judge is intermediary, escrow holder and adjudicator.
 </PRE>
 
 This is a buggy first draft that lets us begin to see who does and
-asserts what, when, during the process of a purchase/sale.  Once
+asserts what, when, during the process of a purchase/sale event.  Once
 converted to syntactically correct Promela and debugged using SPIN and
 elaborated with warrantee service, dispute resolution, partial
 performance, negotiated or penalized delays, etc., the group of
